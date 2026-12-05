@@ -4,12 +4,12 @@
   "cpi": 4.1,
   "core": 2.9,
   "cpiTrend": 1,
-  "nfp": 165,
+  "nfp": -6,
   "fedBias": 1,
   "oilTrend": -1,
-  "vix": 18.4,
+  "vix": 18.5,
   "realYield": 1,
-  "asOf": "03.12.2026 22:39",
+  "asOf": "05.12.2026 04:43",
   "source": "auto",
-  "vixPct": 0.59
+  "vixPct": 0.6
 }
