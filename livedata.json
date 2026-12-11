@@ -1,15 +1,15 @@
 {
   "ism": 53.3,
   "ismDelta": -0.7,
-  "cpi": 4.1,
+  "cpi": 3.7,
   "core": 2.9,
   "cpiTrend": 1,
   "nfp": -6,
   "fedBias": 1,
   "oilTrend": -1,
-  "vix": 21.8,
-  "realYield": 1,
-  "asOf": "10.12.2026 11:34",
+  "vix": 20.7,
+  "realYield": 0,
+  "asOf": "11.12.2026 12:40",
   "source": "auto",
-  "vixPct": 0.76
+  "vixPct": 0.72
 }
