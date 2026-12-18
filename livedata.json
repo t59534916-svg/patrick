@@ -7,9 +7,9 @@
   "nfp": -6,
   "fedBias": 1,
   "oilTrend": -1,
-  "vix": 25.4,
-  "realYield": -1,
-  "asOf": "17.12.2026 03:39",
+  "vix": 23.8,
+  "realYield": 0,
+  "asOf": "18.12.2026 02:38",
   "source": "auto",
-  "vixPct": 0.86
+  "vixPct": 0.82
 }
